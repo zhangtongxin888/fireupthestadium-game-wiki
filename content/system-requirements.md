@@ -24,7 +24,7 @@ Fire Up the Stadium needs Windows 10/11, an Intel Core i5-8400, 8 GB of RAM, a G
 - **Graphics:** a GeForce GTX 1050 meets the minimum, and an NVIDIA GeForce 1660 meets the recommended tier.
 - **Storage:** only 2 GB of available space is needed, which is small for a modern 3D game, so disk space should not be a problem. Once the game is installed, the [Beginner guide](/beginner-guide/) and [Updates and patch notes](/updates/) are good next reads. If you want to see how far players have progressed, [Achievements](/achievements/) lists global unlock rates, and [Official links](/links/) points to the store page.
 
-![Official Steam screenshot: a gas station beside the pitch, with a small robot on the track and the stadium stands behind.](/assets/screenshots/ss-19.jpg)
+![Official Steam screenshot: a gas station beside the pitch, with a small robot on the track and the stadium stands behind.](/assets/screenshots/ss-23.jpg)
 
 ## Steam Deck, Mac and Linux
 

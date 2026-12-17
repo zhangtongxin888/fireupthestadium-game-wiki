@@ -20,7 +20,7 @@ The Tools tab lists tools bought one after another. These six appear in the stor
 
 Later tools are marked as locked until you buy the one before. Each card shows three stats: Power, Gas Use and Burn Area, so compare burn area against gas use before you buy.
 
-![Official Steam screenshot: the Upgrades menu with six columns labelled Player, Torches, Gas, Automation, Drones and Stadium, each a branching tree of upgrades.](/assets/screenshots/ss-9.jpg)
+![Official Steam screenshot: the Upgrades menu with six columns labelled Player, Torches, Gas, Automation, Drones and Stadium, each a branching tree of upgrades.](/assets/screenshots/ss-4.jpg)
 
 ## The upgrade tree
 

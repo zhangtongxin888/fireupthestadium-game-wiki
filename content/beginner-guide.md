@@ -4,7 +4,7 @@ h1: Beginner guide
 description: "How to start Fire Up the Stadium on Steam: restore faded seats with heat, earn cash, refuel your tank at the gas station, upgrade tools and hand work to carts and drones."
 updated: 2026-12-16
 banner: assets/screenshots/ss-1.jpg
-banner_alt: "Official Steam screenshot: close-up of faded stadium seats in the middle of being restored, with a progress bar and a heat tool."
+banner_alt: "Official Steam screenshot: close-up of a faded purple stadium seat being restored by a lit match, next to a faded orange seat, with a fuel gauge and a row of seat progress icons at the bottom."
 next: /tools/, /automation/, /achievements/
 related: /secrets-and-modules/, /seat-colors/, /updates/
 sources: Steam store page, official Steam screenshots, Steam achievements page, Steam news feed
@@ -20,7 +20,7 @@ To start Fire Up the Stadium, restore faded seats with your first tool, a single
 4. **Buy tools and upgrades.** Spend earnings on hotter flames, bigger tanks, faster carts and smarter drones through the upgrade menu.
 5. **Automate.** Lay rails along the rows for burner carts, or release drones to work through entire sections.
 
-![Official Steam screenshot: a gas station machine beside the pitch with a blue gas cylinder, and a refilling prompt showing 9 seconds left.](/assets/screenshots/ss-19.jpg)
+![Official Steam screenshot: a gas station machine beside the pitch with a blue gas cylinder, a small robot vacuum on the track, and a refilling prompt showing 8 s left.](/assets/screenshots/ss-23.jpg)
 
 ## Your first milestones
 

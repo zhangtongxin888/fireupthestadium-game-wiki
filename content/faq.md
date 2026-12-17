@@ -3,8 +3,8 @@ title: "Fire Up the Stadium FAQ: Price, Platforms, Languages, Multiplayer, Demo 
 h1: FAQ
 description: "Answers about the Steam game Fire Up the Stadium: price and launch discount, release date, platforms, languages, multiplayer, demo, achievements, codes and Steam reviews."
 updated: 2026-12-16
-banner: assets/screenshots/ss-18.jpg
-banner_alt: "Official Steam screenshot: a gas station machine beside the pitch with colourful restored stands in the distance."
+banner: assets/screenshots/ss-24.jpg
+banner_alt: "Official Steam screenshot: rows of fully restored seats in purple, orange, green and other colours along the stands, with a stadium restoration sign showing 100.000%."
 next: /beginner-guide/, /system-requirements/, /links/
 related: /achievements/, /updates/, /tools/
 sources: Steam store page, Steam achievements page, Steam news feed
@@ -26,7 +26,7 @@ All 18 languages are interface translations. The store lists no full audio or su
 
 Steam lists Windows only, plus Single-player, Steam Achievements, Steam Cloud and Family Sharing. There are 26 achievements; see [Achievements](/achievements/). PC specs are on [System requirements](/system-requirements/). For a walkthrough of the first hours, read the [Beginner guide](/beginner-guide/); tools are covered on [Tools and upgrades](/tools/), and patch history on [Updates and patch notes](/updates/).
 
-![Official Steam screenshot: the stadium map screen showing restored percentages for each stand.](/assets/screenshots/ss-22.jpg)
+![Official Steam screenshot: the stadium map screen showing restored percentages for each stand.](/assets/screenshots/ss-13.jpg)
 
 ## AI-generated content
 

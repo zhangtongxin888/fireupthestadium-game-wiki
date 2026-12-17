@@ -61,10 +61,10 @@ The 1.0.2 notes do not mention fuel.
 
 ### Screenshot UI facts used (S5)
 - Tools tab cards: Match x1, Lighter x2, Turbo Lighter x3, Gas Torch x4, Metro Torch x5, Flamethrower x6; stats Power, Gas Use, Burn Area (ss-10).
-- Upgrades branches: Player, Torches, Gas, Automation, Drones, Stadium (ss-9).
-- Colors tab: number of colors, seat colors, stand patterns Mosaic, Stripes, Gradient, Waves, Sectors, Stands, Checker, Around; presets Classic, Inferno, Ocean, Sunset, Forest, Royal, Candy, Rainbow (ss-7, ss-11).
-- Modules: "Modules found: 2 of 10"; Economizer, gas use -50% (ss-12).
-- Robot Bonus Zone on curved corner stands (ss-21); Stadium map by stand (ss-22); Manual painting with brush size (ss-23); gas station refilling prompt (ss-19); locked room behind blue doors (ss-20).
+- Upgrades branches: Player, Torches, Gas, Automation, Drones, Stadium (ss-4).
+- Colors tab: number of colors, seat colors, stand patterns Mosaic, Stripes, Gradient, Waves, Sectors, Stands, Checker, Around; presets Classic, Inferno, Ocean, Sunset, Forest, Royal, Candy, Rainbow (ss-9, ss-18).
+- Modules: "Modules found: 2 of 10"; Economizer, gas use -50% (ss-11).
+- Robot Bonus Zone popup (ss-12), corner-stand location bonus (ss-3); Stadium map by stand (ss-13); Manual painting with brush size (ss-14); gas station refilling prompt "8 s left" (ss-23); curved rail loop with hologram cart (ss-22); locked room behind blue doors (ss-20).
 
 ### Achievements (S4)
 See data/achievements.json (26 items with global unlock rates as of 16 December 2026).

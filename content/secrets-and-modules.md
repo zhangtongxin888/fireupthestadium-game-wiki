@@ -20,7 +20,7 @@ Keys are hidden under the plastic of some seats, so you find them by restoring s
 
 Keys open the stadium's locked rooms. The store screenshots show a corridor with blue double doors opening into a room that holds a machine on a lit platform. The achievement **Keeper of Secrets** asks you to open 5 secret rooms, and 35.8% of players have it.
 
-![Official Steam screenshot: the Modules menu with an active Economizer module that cuts gas use by 50%, and a module collection showing 2 of 10 modules found.](/assets/screenshots/ss-12.jpg)
+![Official Steam screenshot: the Modules menu with an active Economizer module that cuts gas use by 50%, and a module collection showing 2 of 10 modules found.](/assets/screenshots/ss-11.jpg)
 
 ## Modules
 
@@ -30,7 +30,7 @@ Modules are rare rewards that change how you play. The Modules screen has an act
 
 ## Stashes
 
-The achievement **Rainy Day Fund** asks you to find 50 stashes, and 41.3% of players have it. Stashes are separate from keys, so keep exploring the stands and rooms as you restore. All three related achievements are listed on [Achievements](/achievements/). Gas-saving upgrades are covered on [Tools and upgrades](/tools/), and refuelling machines on [Automation](/automation/).
+The achievement **Rainy Day Fund** asks you to find 50 stashes, and 41.3% of players have it. Keep exploring the stands and rooms as you restore. All three related achievements are listed on [Achievements](/achievements/). Gas-saving upgrades are covered on [Tools and upgrades](/tools/), and refuelling machines on [Automation](/automation/).
 
 ## FAQ
 

@@ -3,8 +3,8 @@ title: "Fire Up the Stadium Automation Guide: Rails, Burner Carts, Drones and Fu
 h1: Automation: rails, carts and drones
 description: "How automation works in Fire Up the Stadium: lay rails along the rows for burner carts, release drones to restore whole sections, close rails into a loop, and manage fuel."
 updated: 2026-12-16
-banner: assets/screenshots/ss-16.jpg
-banner_alt: "Official Steam screenshot: a curved rail track with a green hologram showing where a piece will be placed, beside rows of seats."
+banner: assets/screenshots/ss-22.jpg
+banner_alt: "Official Steam screenshot: a curved rail track forming a loop, with a green hologram of a cart carrying gas canisters on the rails, in front of rows of faded seats."
 next: /tools/, /achievements/, /updates/
 related: /beginner-guide/, /secrets-and-modules/, /seat-colors/
 sources: Steam store page, official Steam screenshots, Steam achievements page, Steam news feed

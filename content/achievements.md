@@ -3,7 +3,7 @@ title: "Fire Up the Stadium Achievements: All 26 Steam Achievements and How to U
 h1: Achievements
 description: "All 26 Fire Up the Stadium Steam achievements with unlock conditions and global unlock rates, from Row Done and Key Keeper to Sold Out and Is This Even Legal?"
 updated: 2026-12-16
-banner: assets/screenshots/ss-22.jpg
+banner: assets/screenshots/ss-13.jpg
 banner_alt: "Official Steam screenshot: the stadium map screen showing restored percentages for each stand and a stadium restored total."
 next: /secrets-and-modules/, /automation/, /beginner-guide/
 related: /seat-colors/, /tools/, /updates/
@@ -28,18 +28,18 @@ Smart Home (first robot), Track Layer (lay 500 rail pieces), Full Circle (close 
 
 ## Skill and special achievements
 
-- **Running on Fumes:** use up all the gas in your tank. Every player has it.
+- **Running on Fumes:** use up all the gas in your tank.
 - **In the Zone:** restore 20 seats in a row without leaving focus mode.
 - **Keep It Hot:** hold the warm-up at its maximum for one minute.
 - **Overdrive!:** restore 10 seats during a single Overdrive.
 - **Box Office:** earn $100,000 in one playthrough.
 - **Best Seat in the House:** take a ride in the Seat Wagon.
 - **Fan Section:** paint seats by hand and apply the design. See [Seat colors and patterns](/seat-colors/).
-- **Now You've Done It:** the description only says "What have we done…", so it is a hidden achievement.
+- **Now You've Done It:** the description only says "What have we done…", so its unlock condition is not spelled out.
 
 ![Official Steam screenshot: a large flame-painted jet machine blasting fire across red stadium seats.](/assets/screenshots/ss-8.jpg)
 
-> **Verdict:** For 100%, restore every seat for Sold Out, build a rail loop for Full Circle, and scale up to 10 machines for Is This Even Legal?. Leave the hidden Now You've Done It for last, and keep playing after 100% restoration if it has not unlocked.
+> **Verdict:** For 100%, restore every seat for Sold Out, build a rail loop for Full Circle, and scale up to 10 machines for Is This Even Legal?. Leave Now You've Done It, whose description is cryptic, for last, and keep playing after 100% restoration if it has not unlocked.
 
 ## FAQ
 
@@ -53,4 +53,4 @@ Is This Even Legal? (have 10 machines working at the same time), at 26.7% of pla
 Restore 100% of the stadium.
 
 ### What is the Now You've Done It achievement?
-It is a hidden achievement whose description only says "What have we done…".
+Its description only says "What have we done…", so the unlock condition is not spelled out.
