@@ -1,0 +1,82 @@
+{
+ "kind": "requirements",
+ "label": "System requirements",
+ "checked": "2026-12-16",
+ "columns": [
+  {
+   "key": "minimum",
+   "label": "Minimum"
+  },
+  {
+   "key": "recommended",
+   "label": "Recommended"
+  }
+ ],
+ "items": [
+  {
+   "id": "os",
+   "name": "OS",
+   "minimum": "Windows 10/11",
+   "recommended": "Windows 10/11",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/api/appdetails?appids=5563270&l=english&cc=us",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "cpu",
+   "name": "Processor",
+   "minimum": "Intel Core i5-8400",
+   "recommended": "Intel Core i5-12400f",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/api/appdetails?appids=5563270&l=english&cc=us",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "ram",
+   "name": "Memory",
+   "minimum": "8 GB RAM",
+   "recommended": "16 GB RAM",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/api/appdetails?appids=5563270&l=english&cc=us",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "Graphics",
+   "minimum": "GeForce GTX 1050",
+   "recommended": "NVIDIA GeForce 1660",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/api/appdetails?appids=5563270&l=english&cc=us",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "storage",
+   "name": "Storage",
+   "minimum": "2 GB available space",
+   "recommended": "2 GB available space",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/api/appdetails?appids=5563270&l=english&cc=us",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  }
+ ]
+}

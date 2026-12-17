@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "label": "Steam store page",
+   "url": "https://store.steampowered.com/app/5563270/",
+   "note": "Buy the game, read the official description, see the price, the gameplay trailer, screenshots and the Windows system requirements. App 5563270.",
+   "official": true
+  },
+  {
+   "label": "Steam Community hub",
+   "url": "https://steamcommunity.com/app/5563270",
+   "note": "Discussions and community posts. The developer asks players to report bugs and translation mistakes here.",
+   "official": true
+  },
+  {
+   "label": "Steam news hub",
+   "url": "https://store.steampowered.com/news/app/5563270",
+   "note": "Launch post, patch notes and developer announcements.",
+   "official": true
+  },
+  {
+   "label": "Update 1.0.2 patch notes",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133155",
+   "note": "Developer patch notes of 15 December 2026.",
+   "official": true
+  },
+  {
+   "label": "Steam achievements",
+   "url": "https://steamcommunity.com/achievements/5563270",
+   "note": "Global achievement stats for all 26 achievements.",
+   "official": true
+  }
+ ]
+}

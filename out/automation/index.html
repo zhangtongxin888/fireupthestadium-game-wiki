@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fire Up the Stadium Automation Guide: Rails, Burner Carts, Drones and Fuel</title>
+<meta name="description" content="How automation works in Fire Up the Stadium: lay rails along the rows for burner carts, release drones to restore whole sections, close rails into a loop, and manage fuel.">
+<link rel="canonical" href="https://fireupthestadium-game.wiki/automation/">
+<meta name="theme-color" content="#121212">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Fire Up the Stadium Automation Guide: Rails, Burner Carts, Drones and Fuel">
+<meta property="og:description" content="How automation works in Fire Up the Stadium: lay rails along the rows for burner carts, release drones to restore whole sections, close rails into a loop, and manage fuel.">
+<meta property="og:url" content="https://fireupthestadium-game.wiki/automation/">
+<meta property="og:site_name" content="Fire Up the Stadium Wiki">
+<meta property="og:image" content="https://fireupthestadium-game.wiki/assets/capsule-616.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/capsule.jpg">
+<link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=56b803ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you automate in Fire Up the Stadium?", "acceptedAnswer": {"@type": "Answer", "text": "Lay rails along the rows and send burner carts rolling, or release drones to work through entire sections."}}, {"@type": "Question", "name": "How do you get the Full Circle achievement?", "acceptedAnswer": {"@type": "Answer", "text": "Close your rails into a loop."}}, {"@type": "Question", "name": "How do you get Is This Even Legal?", "acceptedAnswer": {"@type": "Answer", "text": "Have 10 machines working at the same time."}}, {"@type": "Question", "name": "Was fuel consumption changed?", "acceptedAnswer": {"@type": "Answer", "text": "The developer announced a fuel rebalance for all machines after launch. The Update 1.0.2 notes do not mention fuel."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fireupthestadium-game.wiki/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fireupthestadium-game.wiki/beginner-guide/"}, {"@type": "ListItem", "position": 3, "name": "Automation", "item": "https://fireupthestadium-game.wiki/automation/"}]}</script>
+</head>
+<body class="t-dark type-guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <button class="nav-toggle" type="button" aria-controls="sidenav" aria-expanded="false" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="/"><img src="/assets/capsule.jpg" alt="" width="32" height="32"><span>Fire Up the Stadium Wiki</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="/beginner-guide/" aria-current="true">Guides</a>
+      <a href="/achievements/">Progress and buying</a>
+      
+    </nav>
+    <div class="search">
+      <input type="search" id="q" placeholder="Search" aria-label="Search the wiki" autocomplete="off">
+      <div id="q-results" class="q-results" hidden></div>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside id="sidenav" class="sidenav" aria-label="Wiki navigation">
+    
+    <details open>
+      <summary>Guides <small>5</small></summary>
+      <ul>
+        <li><a href="/beginner-guide/">Beginner guide</a></li>
+        <li><a href="/tools/">Tools and upgrades</a></li>
+        <li><a href="/automation/" aria-current="page">Automation</a></li>
+        <li><a href="/secrets-and-modules/">Keys, secrets and modules</a></li>
+        <li><a href="/seat-colors/">Seat colors and patterns</a></li>
+        
+      </ul>
+    </details>
+    
+    <details>
+      <summary>Progress and buying <small>5</small></summary>
+      <ul>
+        <li><a href="/achievements/">Achievements</a></li>
+        <li><a href="/system-requirements/">System requirements</a></li>
+        <li><a href="/updates/">Updates and patch notes</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/links/">Official links</a></li>
+        
+      </ul>
+    </details>
+    
+  </aside>
+  <main id="main">
+
+    <article class="article">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">›</span><a href="/beginner-guide/">Guides</a><span aria-hidden="true">›</span><span class="here">Automation</span>
+      </nav>
+      <img class="banner" src="/assets/screenshots/ss-16.jpg" alt="Official Steam screenshot: a curved rail track with a green hologram showing where a piece will be placed, beside rows of seats." width="1920" height="1080">
+      <h1>Automation: rails, carts and drones</h1>
+      <p class="updated">Updated <time datetime="2026-12-16">16 December 2026</time></p>
+      <div class="prose">
+<p>Automation in Fire Up the Stadium lets machines restore seats while you plan your next move. You lay rails along the rows and send burner carts rolling, or release drones to work through entire sections. Upgrades make carts faster and drones smarter, so a one-match job grows into an industrial operation.</p>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#rails-and-burner-carts">Rails and burner carts</a></li><li><a href="#drones-and-robots">Drones and robots</a></li><li><a href="#running-many-machines">Running many machines</a></li><li><a href="#fuel-and-refuelling">Fuel and refuelling</a></li></ul></nav>
+<h2 id="rails-and-burner-carts">Rails and burner carts</h2>
+<p>Rails run along the rows in front of the seats, and carts ride them carrying gas canisters and burners. Rail pieces are placed as you build, and the game shows a hologram preview of where the next piece goes. Two achievements track rail building:</p>
+<ul>
+<li><strong>Track Layer:</strong> lay 500 rail pieces (37.6% of players).</li>
+<li><strong>Full Circle:</strong> close your rails into a loop (28.3% of players).</li>
+</ul>
+<p>Closing your rails into a loop is its own achievement, so plan your layout with a loop in mind once you have enough pieces. Cart and drone upgrades sit in the Automation and Drones branches of the upgrade tree; see <a href="/tools/">Tools and upgrades</a>.</p>
+<p><img src="/assets/screenshots/ss-5.jpg" alt="Official Steam screenshot: a red cart with blue gas canisters on rails in front of faded pink stadium seats." width="1920" height="1080" loading="lazy"></p>
+<h2 id="drones-and-robots">Drones and robots</h2>
+<p>Drones fly over the stands and work through entire sections. The achievement <strong>Smart Home</strong> (put your first robot to work) is unlocked by 99.0% of players, so automation starts early. Update 1.0.2 fixed a bug where a drone could keep flying without a dock.</p>
+<p>The build menu shows a <strong>Robot Bonus Zone</strong>: on the curved corner stands the robot vacuum earns extra money, both for restored seats and for collected litter. Put robots to work in the corners to make the most of that bonus. If you are just starting out, the <a href="/beginner-guide/">Beginner guide</a> explains when automation fits into your progress, and automation achievements are listed on <a href="/achievements/">Achievements</a>.</p>
+<h2 id="running-many-machines">Running many machines</h2>
+<p><strong>Is This Even Legal?</strong> asks you to have 10 machines working at the same time, and 26.7% of players have it. It is one of the rarer achievements, so expect to invest heavily in automation before you reach it. <strong>Best Seat in the House</strong> asks you to take a ride in the Seat Wagon (36.1%).</p>
+<h2 id="fuel-and-refuelling">Fuel and refuelling</h2>
+<p>Machines and tools use gas. On 14 December 2026 the developer acknowledged feedback that the game felt more like a refueling simulator than a stadium restoration game, and said fuel consumption across all machines would be rebalanced in the next update to make refuelling less frequent. Update 1.0.2, released the next day, did not mention fuel, and it fixed canisters that could get stuck hanging in the air. Check <a href="/updates/">Updates and patch notes</a> for later changes. Gas-saving modules from secret rooms also help; see <a href="/secrets-and-modules/">Keys, secrets and modules</a>.</p>
+<blockquote>
+<p><strong>Tip:</strong> Build rail loops through the corner stands where robots earn bonus money, and keep your gas branch upgraded so machines spend less time waiting at the gas station.</p>
+</blockquote>
+
+<h2 id="faq">FAQ</h2>
+<div class="faq-item"><h3>How do you automate in Fire Up the Stadium?</h3><p>Lay rails along the rows and send burner carts rolling, or release drones to work through entire sections.</p></div>
+<div class="faq-item"><h3>How do you get the Full Circle achievement?</h3><p>Close your rails into a loop.</p></div>
+<div class="faq-item"><h3>How do you get Is This Even Legal?</h3><p>Have 10 machines working at the same time.</p></div>
+<div class="faq-item"><h3>Was fuel consumption changed?</h3><p>The developer announced a fuel rebalance for all machines after launch. The Update 1.0.2 notes do not mention fuel.</p></div>
+      </div>
+      <p class="sources">Sources: Steam store page, official Steam screenshots, Steam achievements page, Steam news feed</p>
+      <nav class="next-steps" aria-label="Next steps">
+        <h2>Next steps</h2>
+        <div class="card-row">
+          <a class="card" href="/tools/"><strong>Tools and upgrades</strong><span>Fire Up the Stadium tools and upgrade tree: Match, Lighter, Turbo Lighter, Gas Torch…</span></a>
+          <a class="card" href="/achievements/"><strong>Achievements</strong><span>All 26 Fire Up the Stadium Steam achievements with unlock conditions and global unlock…</span></a>
+          <a class="card" href="/updates/"><strong>Updates and patch notes</strong><span>Fire Up the Stadium update history: the 14 December 2026 Steam launch, the bug reports…</span></a>
+          
+        </div>
+      </nav>
+      <nav class="related" aria-label="Related reading">
+        <h2>Related reading</h2>
+        <ul>
+          <li><a href="/beginner-guide/">Beginner guide</a></li>
+          <li><a href="/secrets-and-modules/">Keys, secrets and modules</a></li>
+          <li><a href="/seat-colors/">Seat colors and patterns</a></li>
+          
+        </ul>
+      </nav>
+      
+    </article>
+
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="foot-grid">
+    
+    <div>
+      <p class="foot-h"><a href="/beginner-guide/">Guides</a></p>
+      <ul>
+        <li><a href="/beginner-guide/">Beginner guide</a></li>
+        <li><a href="/tools/">Tools and upgrades</a></li>
+        <li><a href="/automation/">Automation</a></li>
+        <li><a href="/secrets-and-modules/">Keys, secrets and modules</a></li>
+        <li><a href="/seat-colors/">Seat colors and patterns</a></li>
+        
+      </ul>
+    </div>
+    
+    <div>
+      <p class="foot-h"><a href="/achievements/">Progress and buying</a></p>
+      <ul>
+        <li><a href="/achievements/">Achievements</a></li>
+        <li><a href="/system-requirements/">System requirements</a></li>
+        <li><a href="/updates/">Updates and patch notes</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/links/">Official links</a></li>
+        
+      </ul>
+    </div>
+    
+  </div>
+  <p class="foot-note">Unofficial fan guide to the Steam game Fire Up the Stadium (app 5563270). Not affiliated with DNN Interactive or Valve. Fire Up the Stadium is a trademark of its respective owner.</p>
+  <p class="foot-legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></p>
+</footer>
+<script src="/assets/site.js?v=56b803ec" defer></script>
+</body>
+</html>

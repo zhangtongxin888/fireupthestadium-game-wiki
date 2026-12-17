@@ -1,0 +1,183 @@
+[
+  {
+    "url": "/",
+    "type": "home",
+    "query": [
+      "fire up the stadium",
+      "fire up the stadium wiki",
+      "fire up the stadium game",
+      "fire up the stadium steam"
+    ]
+  },
+  {
+    "url": "/beginner-guide/",
+    "type": "guide",
+    "section": "game",
+    "nav": "Beginner guide",
+    "query": [
+      "fire up the stadium guide",
+      "fire up the stadium how to play",
+      "fire up the stadium beginner",
+      "fire up the stadium gameplay"
+    ],
+    "aliases": [
+      "Beginner guide",
+      "How to play"
+    ]
+  },
+  {
+    "url": "/tools/",
+    "type": "guide",
+    "section": "game",
+    "nav": "Tools and upgrades",
+    "data": "tools",
+    "query": [
+      "fire up the stadium tools",
+      "fire up the stadium upgrades",
+      "fire up the stadium upgrade tree",
+      "fire up the stadium jet engine"
+    ],
+    "aliases": [
+      "Tools",
+      "Upgrades",
+      "Upgrade tree"
+    ]
+  },
+  {
+    "url": "/automation/",
+    "type": "guide",
+    "section": "game",
+    "nav": "Automation",
+    "query": [
+      "fire up the stadium automation",
+      "fire up the stadium rails",
+      "fire up the stadium drones",
+      "fire up the stadium burner carts",
+      "fire up the stadium fuel"
+    ],
+    "aliases": [
+      "Carts and drones",
+      "Rails"
+    ]
+  },
+  {
+    "url": "/secrets-and-modules/",
+    "type": "guide",
+    "section": "game",
+    "nav": "Keys, secrets and modules",
+    "query": [
+      "fire up the stadium keys",
+      "fire up the stadium secret rooms",
+      "fire up the stadium modules",
+      "fire up the stadium stashes"
+    ],
+    "aliases": [
+      "Secret rooms",
+      "Modules",
+      "Keys"
+    ]
+  },
+  {
+    "url": "/seat-colors/",
+    "type": "guide",
+    "section": "game",
+    "nav": "Seat colors and patterns",
+    "query": [
+      "fire up the stadium colors",
+      "fire up the stadium seat colors",
+      "fire up the stadium patterns",
+      "fire up the stadium paint"
+    ],
+    "aliases": [
+      "Seat colours",
+      "Patterns"
+    ]
+  },
+  {
+    "url": "/achievements/",
+    "type": "list",
+    "section": "progress",
+    "nav": "Achievements",
+    "data": "achievements",
+    "query": [
+      "fire up the stadium achievements",
+      "fire up the stadium all achievements",
+      "fire up the stadium 100%"
+    ],
+    "aliases": [
+      "Achievements"
+    ]
+  },
+  {
+    "url": "/system-requirements/",
+    "type": "guide",
+    "section": "progress",
+    "nav": "System requirements",
+    "data": "requirements",
+    "query": [
+      "fire up the stadium system requirements",
+      "fire up the stadium pc requirements",
+      "fire up the stadium steam deck"
+    ],
+    "aliases": [
+      "PC requirements",
+      "System specs"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "type": "updates",
+    "section": "progress",
+    "nav": "Updates and patch notes",
+    "data": "updates",
+    "query": [
+      "fire up the stadium update",
+      "fire up the stadium patch notes",
+      "fire up the stadium news"
+    ],
+    "aliases": [
+      "Patch notes"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "type": "guide",
+    "section": "progress",
+    "nav": "FAQ",
+    "data": "languages",
+    "query": [
+      "fire up the stadium faq",
+      "fire up the stadium price",
+      "fire up the stadium multiplayer",
+      "fire up the stadium demo",
+      "fire up the stadium codes"
+    ],
+    "aliases": [
+      "Frequently asked questions"
+    ]
+  },
+  {
+    "url": "/links/",
+    "type": "links",
+    "section": "progress",
+    "nav": "Official links",
+    "data": "links",
+    "query": [
+      "fire up the stadium steam page",
+      "fire up the stadium official"
+    ],
+    "aliases": [
+      "Official links"
+    ]
+  },
+  {
+    "url": "/privacy/",
+    "type": "legal",
+    "nav": "Privacy"
+  },
+  {
+    "url": "/terms/",
+    "type": "legal",
+    "nav": "Terms"
+  }
+]

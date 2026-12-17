@@ -1,0 +1,355 @@
+{
+ "kind": "achievements",
+ "label": "Achievements",
+ "checked": "2026-12-16",
+ "columns": [
+  {
+   "key": "how",
+   "label": "How to unlock"
+  },
+  {
+   "key": "global",
+   "label": "Global unlock rate"
+  }
+ ],
+ "items": [
+  {
+   "id": "running-on-fumes",
+   "name": "Running on Fumes",
+   "how": "Use up all the gas in your tank.",
+   "global": "100.0%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "row-done",
+   "name": "Row Done",
+   "how": "Finish your first row.",
+   "global": "99.3%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "smart-home",
+   "name": "Smart Home",
+   "how": "Put your first robot to work.",
+   "global": "99.0%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "the-first-hundred",
+   "name": "The First Hundred",
+   "how": "Restore 100 seats.",
+   "global": "92.8%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "first-step",
+   "name": "First Step",
+   "how": "Restore 1% of the stadium.",
+   "global": "87.1%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "block-party",
+   "name": "Block Party",
+   "how": "Finish your first block.",
+   "global": "78.7%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "getting-started",
+   "name": "Getting Started",
+   "how": "Restore 3% of the stadium.",
+   "global": "74.6%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "on-a-roll",
+   "name": "On a Roll",
+   "how": "Restore 5% of the stadium.",
+   "global": "66.1%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "key-keeper",
+   "name": "Key Keeper",
+   "how": "Find your first key.",
+   "global": "62.8%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "double-digits",
+   "name": "Double Digits",
+   "how": "Restore 10% of the stadium.",
+   "global": "55.1%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "rainy-day-fund",
+   "name": "Rainy Day Fund",
+   "how": "Find 50 stashes.",
+   "global": "41.3%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "quarter-time",
+   "name": "Quarter Time",
+   "how": "Restore 25% of the stadium.",
+   "global": "41.0%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "in-the-zone",
+   "name": "In the Zone",
+   "how": "Restore 20 seats in a row without leaving focus mode.",
+   "global": "40.5%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "track-layer",
+   "name": "Track Layer",
+   "how": "Lay 500 rail pieces.",
+   "global": "37.6%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "fan-section",
+   "name": "Fan Section",
+   "how": "Paint seats by hand and apply the design.",
+   "global": "37.4%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "best-seat-in-the-house",
+   "name": "Best Seat in the House",
+   "how": "Take a ride in the Seat Wagon.",
+   "global": "36.1%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "keeper-of-secrets",
+   "name": "Keeper of Secrets",
+   "how": "Open 5 secret rooms.",
+   "global": "35.8%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "keep-it-hot",
+   "name": "Keep It Hot",
+   "how": "Hold the warm-up at its maximum for one minute.",
+   "global": "34.0%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "half-time",
+   "name": "Half-Time",
+   "how": "Restore 50% of the stadium.",
+   "global": "33.3%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "box-office",
+   "name": "Box Office",
+   "how": "Earn $100,000 in one playthrough.",
+   "global": "32.8%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "home-stretch",
+   "name": "Home Stretch",
+   "how": "Restore 75% of the stadium.",
+   "global": "29.8%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "full-circle",
+   "name": "Full Circle",
+   "how": "Close your rails into a loop.",
+   "global": "28.3%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "sold-out",
+   "name": "Sold Out",
+   "how": "Restore 100% of the stadium.",
+   "global": "28.0%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "now-youve-done-it",
+   "name": "Now You've Done It",
+   "how": "What have we done…",
+   "global": "27.4%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "overdrive",
+   "name": "Overdrive!",
+   "how": "Restore 10 seats during a single Overdrive.",
+   "global": "27.3%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "is-this-even-legal",
+   "name": "Is This Even Legal?",
+   "how": "Have 10 machines working at the same time.",
+   "global": "26.7%",
+   "sources": [
+    {
+     "url": "https://steamcommunity.com/achievements/5563270",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  }
+ ]
+}

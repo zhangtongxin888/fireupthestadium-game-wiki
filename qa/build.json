@@ -1,0 +1,97 @@
+{
+ "pages": [
+  {
+   "url": "/",
+   "type": "home",
+   "words": 542,
+   "links": 8,
+   "tables": 1
+  },
+  {
+   "url": "/beginner-guide/",
+   "type": "guide",
+   "words": 561,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/tools/",
+   "type": "guide",
+   "words": 509,
+   "links": 4,
+   "tables": 1
+  },
+  {
+   "url": "/automation/",
+   "type": "guide",
+   "words": 531,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/secrets-and-modules/",
+   "type": "guide",
+   "words": 393,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/seat-colors/",
+   "type": "guide",
+   "words": 413,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/achievements/",
+   "type": "list",
+   "words": 726,
+   "links": 5,
+   "tables": 1
+  },
+  {
+   "url": "/system-requirements/",
+   "type": "guide",
+   "words": 392,
+   "links": 5,
+   "tables": 1
+  },
+  {
+   "url": "/updates/",
+   "type": "updates",
+   "words": 517,
+   "links": 3,
+   "tables": 0
+  },
+  {
+   "url": "/faq/",
+   "type": "guide",
+   "words": 424,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/links/",
+   "type": "links",
+   "words": 405,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/privacy/",
+   "type": "legal",
+   "words": 241,
+   "links": 0,
+   "tables": 0
+  },
+  {
+   "url": "/terms/",
+   "type": "legal",
+   "words": 188,
+   "links": 0,
+   "tables": 0
+  }
+ ],
+ "planned_not_written": [],
+ "warnings": []
+}

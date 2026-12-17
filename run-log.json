@@ -1,0 +1,42 @@
+{
+  "game": "Fire Up the Stadium",
+  "platform": "Steam",
+  "project_slug": "steam-5563270",
+  "appid": 5563270,
+  "domain": "fireupthestadium-game.wiki",
+  "layout": "repository root",
+  "flow": "game-wiki-site-builder",
+  "toolkit_version": "0.1.0",
+  "toolkit_commit": "374b7d1778d399d1bd03fd6b3756188bd970ae27",
+  "reference_site": "/workspace/roblox-sites/taintedgrailakingforetold-game-wiki",
+  "runner": "Grok Bot executor",
+  "form": "D",
+  "stages": [
+    {
+      "id": "0",
+      "note": "Identity confirmed on live appdetails: Fire Up the Stadium, app 5563270, DNN Interactive. Same-name Roblox game excluded."
+    },
+    {
+      "id": "1",
+      "note": "Google autocomplete: game, steam only."
+    },
+    {
+      "id": "2",
+      "note": "Facts from appdetails, store page, news API, achievements page and 24 official screenshots. See RESEARCH.md."
+    },
+    {
+      "id": "3",
+      "note": "Form D, 13 pages."
+    },
+    {
+      "id": "4",
+      "note": "Pages written from official facts. Ads pending."
+    },
+    {
+      "id": "5",
+      "note": "build.py --strict passed; check.py passed; render check 14 pages x desktop/mobile: 0 problems."
+    }
+  ],
+  "pages_total": 13,
+  "launched_at": null
+}

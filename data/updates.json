@@ -1,0 +1,24 @@
+{
+ "items": [
+  {
+   "date": "2026-12-14",
+   "title": "Fire Up the Stadium launches on Steam",
+   "summary": "DNN Interactive announced the launch with the post \"Fire Up the Stadium launches today!\". The Steam store lists the release date as 14 December 2026."
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Bug reports thread opened",
+   "summary": "The developer asked players to report bugs and translation mistakes in a dedicated post and promised to fix them as quickly as possible."
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Less Refueling, More Restoring!",
+   "summary": "After feedback that the game felt more like a refueling simulator, the developer said fuel consumption across all machines would be rebalanced in the next update so refueling happens less often."
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Update 1.0.2",
+   "summary": "The three top gas tools can now restore a whole seat at once, for example while riding a cart, and their income bonus was increased. Fixes: a drone could keep flying without a dock, canisters could get stuck hanging in the air, and a player pushed onto the pitch is now returned to the stands."
+  }
+ ]
+}

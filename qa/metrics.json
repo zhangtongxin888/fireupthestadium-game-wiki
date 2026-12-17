@@ -1,0 +1,101 @@
+{
+ "pages": 14,
+ "metrics": {
+  "content_pages": 10,
+  "thin_pages": [],
+  "dirty_pages": {},
+  "share_300_words": 1.0,
+  "words_median": 488.0,
+  "words_p10": 425,
+  "words_total": 5074,
+  "body_links_median": 5.0,
+  "body_links_under_3": [],
+  "article_pages_300_1200": 10,
+  "pages_with_table": 4,
+  "advice_per_1000_words": 12.0,
+  "source_talk_pages": {},
+  "source_talk_per_1000_words": 0.0,
+  "fake_test_pages": [],
+  "faq_pages": 10,
+  "sidebar_pages": 10,
+  "imgs_without_size": [],
+  "home": {
+   "words": 951,
+   "links": 70,
+   "image_near_top": true,
+   "table_before_image": false,
+   "nav_toggle": true
+  }
+ },
+ "mechanical": {
+  "坏链": [],
+  "缺图或缺资源": [],
+  "重复的 title": [],
+  "缺 title": [],
+  "重复的 description": [],
+  "缺 description": [],
+  "重复的 H1": [],
+  "H1 不是恰好一个": [],
+  "缺 canonical": [],
+  "html lang 缺失": [],
+  "sitemap 与页面不一致": [],
+  "缺 robots.txt 或 404": [],
+  "法律页或 404 有广告代码": []
+ },
+ "bench": {},
+ "bench_dedicated": 0,
+ "topics": {
+  "total": 26,
+  "covered": 18,
+  "gaps": [
+   "入门/操作: No control list or controller support published.",
+   "核心内容/地图或关卡: One stadium; stands named only on the map screen.",
+   "进度/结局: No endings; goal is 100% restoration.",
+   "策略/tier list: No ranking basis published.",
+   "版本/试玩与正式版: No demo listed.",
+   "状态/在线人数: Single-player; not tracked.",
+   "模组/模组: No mod support stated.",
+   "兑换码/codes: Steam game; no codes announced; no autocomplete evidence."
+  ],
+  "url_missing_in_out": [],
+  "gap_without_reason": []
+ },
+ "entities": {
+  "achievements": {
+   "source_total": 26,
+   "in_data": 26,
+   "with_page": 0,
+   "shown": 26,
+   "not_shown": []
+  },
+  "languages": {
+   "source_total": 18,
+   "in_data": 18,
+   "with_page": 0,
+   "shown": 18,
+   "not_shown": []
+  },
+  "requirements": {
+   "source_total": 5,
+   "in_data": 5,
+   "with_page": 0,
+   "shown": 5,
+   "not_shown": []
+  },
+  "snapshot": {
+   "source_total": null,
+   "in_data": 12,
+   "with_page": 0,
+   "shown": 12,
+   "not_shown": []
+  },
+  "tools": {
+   "source_total": 6,
+   "in_data": 6,
+   "with_page": 0,
+   "shown": 6,
+   "not_shown": []
+  }
+ },
+ "passed": true
+}

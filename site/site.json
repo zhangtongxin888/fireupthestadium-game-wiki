@@ -1,0 +1,91 @@
+{
+  "name": "Fire Up the Stadium Wiki",
+  "game": "Fire Up the Stadium",
+  "platform": "Steam",
+  "base_url": "https://fireupthestadium-game.wiki",
+  "lang": "en",
+  "updated": "2026-12-16",
+  "tagline": "First-person incremental restoration game from DNN Interactive on Steam, released 14 December 2026. Restore faded stadium seats with fire, earn cash, upgrade your tools and automate the work.",
+  "theme": {
+    "preset": "ember",
+    "colors": {
+      "accent": "#f5a05a",
+      "accent_ink": "#1a0d05",
+      "accent2": "#3f6fe0",
+      "link": "#f5bd88"
+    },
+    "fonts": {}
+  },
+  "logo": "assets/capsule.jpg",
+  "footer_note": "Unofficial fan guide to the Steam game Fire Up the Stadium (app 5563270). Not affiliated with DNN Interactive or Valve. Fire Up the Stadium is a trademark of its respective owner.",
+  "hero": {
+    "image": "assets/capsule-616.jpg",
+    "image_alt": "Official Steam header art for Fire Up the Stadium: the game logo over faded stadium seats, a hand holding a blowtorch aimed at a blue seat.",
+    "layout": "split",
+    "quote": "Start small. Burn big.",
+    "badges": [
+      {
+        "label": "Released",
+        "value": "14 Dec 2026"
+      },
+      {
+        "label": "Price",
+        "value": "$6.49"
+      },
+      {
+        "label": "Achievements",
+        "value": "26"
+      },
+      {
+        "auto": "updated"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Beginner guide",
+        "url": "/beginner-guide/"
+      },
+      {
+        "label": "Achievements",
+        "url": "/achievements/"
+      },
+      {
+        "label": "Tools and upgrades",
+        "url": "/tools/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "game",
+      "label": "Guides",
+      "blurb": "How the restoration loop works: tools, upgrades, automation with carts and drones, keys, secret rooms, modules and seat colours.",
+      "image": "assets/screenshots/ss-5.jpg"
+    },
+    {
+      "id": "progress",
+      "label": "Progress and buying",
+      "blurb": "All 26 achievements, patch notes, Windows system requirements, price and official links.",
+      "image": "assets/screenshots/ss-22.jpg"
+    }
+  ],
+  "home": {
+    "popular": [
+      "/beginner-guide/",
+      "/tools/",
+      "/automation/",
+      "/secrets-and-modules/",
+      "/seat-colors/",
+      "/achievements/",
+      "/updates/",
+      "/system-requirements/",
+      "/faq/",
+      "/links/"
+    ]
+  },
+  "autolink": {
+    "enabled": true,
+    "max": 8,
+    "exclude": []
+  }
+}

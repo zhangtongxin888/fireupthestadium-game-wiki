@@ -1,0 +1,26 @@
+{
+  "achievements": {
+    "source_total": 26,
+    "source": "https://steamcommunity.com/achievements/5563270"
+  },
+  "languages": {
+    "source_total": 18,
+    "source": "https://store.steampowered.com/app/5563270/"
+  },
+  "requirements": {
+    "source_total": 5,
+    "source": "https://store.steampowered.com/api/appdetails?appids=5563270&l=english&cc=us"
+  },
+  "tools": {
+    "source_total": 6,
+    "source": "official Steam screenshots (tools shown)"
+  },
+  "screenshots": {
+    "source_total": 24,
+    "source": "Steam appdetails"
+  },
+  "updates": {
+    "source_total": 4,
+    "source": "Steam news API"
+  }
+}

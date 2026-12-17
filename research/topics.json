@@ -1,0 +1,160 @@
+{
+  "topics": [
+    {
+      "category": "入门",
+      "topic": "新手指南",
+      "url": "/beginner-guide/",
+      "reason": "Core loop from the store description."
+    },
+    {
+      "category": "入门",
+      "topic": "操作",
+      "url": null,
+      "reason": "No control list or controller support published."
+    },
+    {
+      "category": "入门",
+      "topic": "联机或合作",
+      "url": "/faq/",
+      "reason": "Single-player only."
+    },
+    {
+      "category": "入门",
+      "topic": "存档",
+      "url": "/faq/",
+      "reason": "Steam Cloud listed; covered in FAQ."
+    },
+    {
+      "category": "入门",
+      "topic": "常见问题",
+      "url": "/faq/",
+      "reason": "FAQ page plus home FAQ."
+    },
+    {
+      "category": "核心内容",
+      "topic": "道具或装备",
+      "url": "/tools/",
+      "reason": "Tools shown in screenshots."
+    },
+    {
+      "category": "核心内容",
+      "topic": "模块",
+      "url": "/secrets-and-modules/",
+      "reason": "Rare modules from locked rooms."
+    },
+    {
+      "category": "核心内容",
+      "topic": "地图或关卡",
+      "url": null,
+      "reason": "One stadium; stands named only on the map screen."
+    },
+    {
+      "category": "核心内容",
+      "topic": "自动化",
+      "url": "/automation/",
+      "reason": "Rails, carts, drones."
+    },
+    {
+      "category": "核心内容",
+      "topic": "自定义",
+      "url": "/seat-colors/",
+      "reason": "Colours and patterns."
+    },
+    {
+      "category": "进度",
+      "topic": "成就",
+      "url": "/achievements/",
+      "reason": "26 achievements published."
+    },
+    {
+      "category": "进度",
+      "topic": "流程攻略",
+      "url": "/beginner-guide/",
+      "reason": "Progress milestones covered by achievements."
+    },
+    {
+      "category": "进度",
+      "topic": "隐藏内容",
+      "url": "/secrets-and-modules/",
+      "reason": "Keys, secret rooms, stashes."
+    },
+    {
+      "category": "进度",
+      "topic": "结局",
+      "url": null,
+      "reason": "No endings; goal is 100% restoration."
+    },
+    {
+      "category": "策略",
+      "topic": "通用技巧",
+      "url": "/tools/",
+      "reason": "Spending advice."
+    },
+    {
+      "category": "策略",
+      "topic": "tier list",
+      "url": null,
+      "reason": "No ranking basis published."
+    },
+    {
+      "category": "版本",
+      "topic": "更新日志",
+      "url": "/updates/",
+      "reason": "Launch and 1.0.2."
+    },
+    {
+      "category": "版本",
+      "topic": "试玩与正式版",
+      "url": null,
+      "reason": "No demo listed."
+    },
+    {
+      "category": "购买决策",
+      "topic": "发售日和价格",
+      "url": "/faq/",
+      "reason": "Released 14 Dec 2026, $6.49."
+    },
+    {
+      "category": "购买决策",
+      "topic": "平台和主机",
+      "url": "/faq/",
+      "reason": "Windows only."
+    },
+    {
+      "category": "购买决策",
+      "topic": "Steam Deck",
+      "url": "/system-requirements/",
+      "reason": "No rating assigned."
+    },
+    {
+      "category": "购买决策",
+      "topic": "系统配置",
+      "url": "/system-requirements/",
+      "reason": "Official specs."
+    },
+    {
+      "category": "购买决策",
+      "topic": "值不值得买",
+      "url": "/",
+      "reason": "Verdict on home."
+    },
+    {
+      "category": "状态",
+      "topic": "在线人数",
+      "url": null,
+      "reason": "Single-player; not tracked."
+    },
+    {
+      "category": "模组",
+      "topic": "模组",
+      "url": null,
+      "reason": "No mod support stated."
+    },
+    {
+      "category": "兑换码",
+      "topic": "codes",
+      "url": null,
+      "reason": "Steam game; no codes announced; no autocomplete evidence."
+    }
+  ]
+}

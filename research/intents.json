@@ -1,0 +1,58 @@
+[
+  {
+    "query": "fire up the stadium",
+    "intent": "导航",
+    "evidence": "Google autocomplete",
+    "priority": 1,
+    "page": "/"
+  },
+  {
+    "query": "fire up the stadium steam",
+    "intent": "导航",
+    "evidence": "Google autocomplete",
+    "priority": 1,
+    "page": "/"
+  },
+  {
+    "query": "fire up the stadium game",
+    "intent": "导航",
+    "evidence": "Google autocomplete",
+    "priority": 2,
+    "page": "/"
+  },
+  {
+    "query": "fire up the stadium achievements",
+    "intent": "进度",
+    "evidence": "推断",
+    "priority": 3,
+    "page": "/achievements/"
+  },
+  {
+    "query": "fire up the stadium guide",
+    "intent": "操作",
+    "evidence": "推断",
+    "priority": 3,
+    "page": "/beginner-guide/"
+  },
+  {
+    "query": "fire up the stadium upgrades",
+    "intent": "查表",
+    "evidence": "推断",
+    "priority": 3,
+    "page": "/tools/"
+  },
+  {
+    "query": "fire up the stadium system requirements",
+    "intent": "购买决策",
+    "evidence": "推断",
+    "priority": 4,
+    "page": "/system-requirements/"
+  },
+  {
+    "query": "fire up the stadium price",
+    "intent": "购买决策",
+    "evidence": "推断",
+    "priority": 4,
+    "page": "/faq/"
+  }
+]

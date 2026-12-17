@@ -1,0 +1,95 @@
+{
+ "kind": "tools",
+ "label": "Tools shown in the store screenshots",
+ "checked": "2026-12-16",
+ "columns": [
+  {
+   "key": "tier",
+   "label": "Tier label"
+  },
+  {
+   "key": "desc",
+   "label": "In-game description"
+  }
+ ],
+ "items": [
+  {
+   "id": "match",
+   "name": "Match",
+   "tier": "x1",
+   "desc": "A tiny flame. Everyone starts somewhere.",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/app/5563270/",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "lighter",
+   "name": "Lighter",
+   "tier": "x2",
+   "desc": "A reliable classic: fire always at hand.",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/app/5563270/",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "turbo-lighter",
+   "name": "Turbo Lighter",
+   "tier": "x3",
+   "desc": "A windproof jet, hotter and steadier than a regular lighter.",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/app/5563270/",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gas-torch",
+   "name": "Gas Torch",
+   "tier": "x4",
+   "desc": "A blue flame on a canister. Plastic comes alive before your eyes.",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/app/5563270/",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "metro-torch",
+   "name": "Metro Torch",
+   "tier": "x5",
+   "desc": "Hot gas and a long neck, reaches the neighbouring seat.",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/app/5563270/",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "flamethrower",
+   "name": "Flamethrower",
+   "tier": "x6",
+   "desc": "Floods half a row with fire. Burns through gas fast!",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/app/5563270/",
+     "seen": "2026-12-16",
+     "status": "已确认"
+    }
+   ]
+  }
+ ]
+}
